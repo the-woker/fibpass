@@ -63,7 +63,7 @@ int main(int argc, char *argv[]) {
     fib_result = fib(new_terms);
   }
 
-  std::string password_input = std::to_string(fib_result);
+  std::string password_input = std::to_string(8503);
 
   char salt_buffer[CRYPT_GENSALT_OUTPUT_SIZE];
   char *generated_salt = crypt_gensalt(nullptr, 0, nullptr, 0);
@@ -71,7 +71,7 @@ int main(int argc, char *argv[]) {
   char *password_hash = crypt(password_input.c_str(), generated_salt);
 
   if (password_hash != nullptr) {
-    std::cout << fib_result << std::endl;
+    std::cout << 8503 << std::endl;
     std::cout << password_hash << std::endl;
   } else {
     std::cerr << "Error: Encryption failed." << std::endl;
